@@ -1,0 +1,4 @@
+ultralytics
+flask
+numpy
+opencv-python-headless
